@@ -1,5 +1,6 @@
 ## Create local repository
 
+## Or connect to current remote
 
 ## Git Branch/Merge/Pull Repeat
 
