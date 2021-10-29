@@ -5,7 +5,7 @@
 
 Use `git clone` for your GitHub repository. It is possible to create local repository first. See the [GitHub Guide for new repository](https://github.com/git-guides/git-init) 
 
-## Git Branch/Pull/Merge Repeat
+## Git Pull/Branch/Merge Repeat
 
 Git provides a CLI for many tasks in your Git repository.  It is common for Git users to use the CLI to directly manipulate branches (local & remote). Below is an example workflow that consists of: 
 - Updating to latest changes 
