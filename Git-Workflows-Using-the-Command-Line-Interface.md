@@ -2,7 +2,8 @@
 [Installing Git](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git) 
 
 ## Initializing a repository
-Either using `git clone` or `git init ... git push` commands. See the [GitHub Guide for new repository](https://github.com/git-guides/git-init) 
+
+Use `git clone` for your GitHub repository. It is possible to create local repository first. See the [GitHub Guide for new repository](https://github.com/git-guides/git-init) 
 
 ## Git Branch/Pull/Merge Repeat
 
@@ -22,6 +23,7 @@ c:\code\MyRepo> git branch
 c:\code\MyRepo> git checkout main
 c:\code\MyRepo> git pull
 ``` 
+> **NOTE:** `git checkout` will show errors if there are any modified files. Either `git commit` them to working branch, `git stash` them or discard the changes if they are unwanted.
 ### Branch
 #### Create a (new) working branch
 ``` 
@@ -48,14 +50,14 @@ Changes not staged for commit:
 
 no changes added to commit (use "git add" and/or "git commit -a")
 ```
-NOTE: The `git add` is used for both **modified** files and **new** files.  To delete a file, use `git rm <file>`. 
+> **NOTE:** The `git add` is used for both **modified** files and **new** files.  To delete a file, use `git rm <file>`. 
 
 #### Stage files and commit
 ```
 c:\code\MyRepo> git add foo.txt
 c:\code\MyRepo> git commit -m "Add foo.txt"
 ```
-#### Now push your changes
+#### Now push changes to _remote_ repository
 ```
 c:\code\MyRepo> git push
 fatal: The current branch workitem123 has no upstream branch.
@@ -81,9 +83,9 @@ Typical Tasks for Most Pull Requests:
 * Marking tasks with status (Complete)
 * Merging / conflict resolution (and maybe another signoff).  (On large projects previous PR's can create conflicts) 
 
-**NOTE1:** It is likely that changes will be required (code review feedback for example).  These changes will be made in the **local** branch.  Edit and commit changes and `git add` the updated files and use `git commit`.  Finally use `git push` update the remote branch.  That will automatically update the Pull Request.
+>**NOTE1:** It is likely that changes will be required (code review feedback for example).  These changes will be made in the **local** branch.  Edit and commit changes and `git add` the updated files and use `git commit`.  Finally use `git push` update the remote branch.  That will automatically update the Pull Request.
 
-**NOTE2:** Once the Pull Request is complete, all change history is now in _main_ branch.  The branch ('workitem123' in this scenario) is obsolete. It is recommended to delete this branch locally `git branch -d workitem123`.
+>**NOTE2:** Once the Pull Request is complete, all change history is now in _main_ branch.  The branch ('workitem123' in this scenario) is obsolete. It is recommended to delete this branch locally `git branch -d workitem123`.
 
 Much of this is exposed via a website GitHub also has a CLI which supports pull requests (among others).
 
