@@ -1,24 +1,30 @@
 ## Installing Git Tools
-[Installing Git](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git)
+[Installing Git](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git) 
 
 ## Initializing a repository
-Either `git clone` or `git init ... git push`
-
-See the [GitHub Guide for new repository](https://github.com/git-guides/git-init)
+Either using `git clone` or `git init ... git push` commands. See the [GitHub Guide for new repository](https://github.com/git-guides/git-init) 
 
 ## Git Branch/Pull/Merge Repeat
 
-Git provides a CLI for many tasks in your Git repository.  It is common for Git users to use the CLI to directly manipulate branches (local & remote). Some examples include:
+Git provides a CLI for many tasks in your Git repository.  It is common for Git users to use the CLI to directly manipulate branches (local & remote). Below is an example workflow that consists of: 
+- Updating to latest changes 
+- Creating new working branch 
+- Editing files and commiting changes 
+- Pushing those changes to the 'remote' branch 
+- Initiating a pull request 
 
-### Get latest updates to Main branch (get any changes others have made)
+### Get latest updates to Main branch
+See which branch is active.
 ``` 
 c:\code\MyRepo> git branch
-* BugFix  <-- this means 'BugFix' is active branch
+* BugFix       <== '*' denotes active branch
   main
-
+``` 
+Checkout 'main' branch and pull any changes.
+```
 c:\code\MyRepo> git checkout main
 c:\code\MyRepo> git pull
-```
+``` 
 ### Branch
 #### Create a (new) working branch
 ``` 
@@ -58,6 +64,7 @@ To push the current branch and set the remote as upstream, use
 ```
 c:\code\MyRepo> git push --set-upstream origin workitem123
 ``` 
+
 ### Now you can create a Pull Request
 Either use the GitHub web interface or you can use the GitHub CLI 
 
@@ -69,7 +76,11 @@ Typical Tasks for Most Pull Requests:
 * Code Review (team)
 * Change Signoff (Many projects require signoff from specific people)
 * Marking tasks with status (Complete)
-* Merging / conflict resolution (and maybe another signoff).  (On large projects previous PR's can create conflicts)
+* Merging / conflict resolution (and maybe another signoff).  (On large projects previous PR's can create conflicts) 
+
+**NOTE1:** It is likely that changes will be required (code review feedback for example).  These changes will be made in the **local** branch.  Edit and commit changes and `git add` the updated files and use `git commit`.  Finally use `git push` update the remote branch.  That will automatically update the Pull Request.
+
+**NOTE2:** Once the Pull Request is complete, all change history is now in _main_ branch.  The branch ('workitem123' in this scenario) is obsolete. It is recommended to delete this branch locally `git branch -d workitem123`.
 
 Much of this is exposed via a website GitHub also has a CLI which supports pull requests (among others).
 
