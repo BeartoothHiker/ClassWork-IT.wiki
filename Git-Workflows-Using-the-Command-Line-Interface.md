@@ -1,6 +1,10 @@
 ## Create local repository
 
-## Or connect to current remote
+## Connect to GitHub repository using **git clone**
+`
+cd c:\myRepos
+c:\myRepos> git clone https://github.com/BeartoothHiker/ClassWork-IT.git
+`
 
 ## Git Branch/Merge/Pull Repeat
 
