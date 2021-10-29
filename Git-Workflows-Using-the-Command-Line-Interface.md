@@ -1,4 +1,7 @@
-###  Git Branch/Merge/Pull Repeat: _using the Git Command Line Interface (CLI)_
+## Create local repository
+
+
+## Git Branch/Merge/Pull Repeat
 
 Git provides a CLI for many tasks in your Git repository.  It is common for Git users to use the CLI to directly manipulate branches (local & remote).  Some examples include:
 * `pull` changes from the Remote repository/branch (or you can `fetch` + `merge`)
