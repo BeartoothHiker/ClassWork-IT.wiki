@@ -20,7 +20,7 @@ c:\code\MyRepo> git branch
 * BugFix       <== '*' denotes active branch
   main
 ``` 
-Checkout 'main' branch and pull any changes.
+### Pull Changes in 'main' Branch
 ```
 c:\code\MyRepo> git checkout main
 c:\code\MyRepo> git pull
