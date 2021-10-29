@@ -13,15 +13,12 @@ Git provides a CLI for many tasks in your Git repository.  It is common for Git 
 - Pushing those changes to the 'remote' branch 
 - Initiating a pull request 
 
-### Get latest updates to Main branch
-See which branch is active.
-``` 
+### Pull Changes in 'main' Branch
+```
 c:\code\MyRepo> git branch
 * BugFix       <== '*' denotes active branch
   main
-``` 
-### Pull Changes in 'main' Branch
-```
+
 c:\code\MyRepo> git checkout main
 c:\code\MyRepo> git pull
 ``` 
