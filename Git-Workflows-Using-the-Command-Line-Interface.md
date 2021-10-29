@@ -1,7 +1,6 @@
-## Git Branch/Merge/Pull Repeat: _using the Git Command Line Interface (CLI)_
+###  Git Branch/Merge/Pull Repeat: _using the Git Command Line Interface (CLI)_
 
-### Common Workflow Commands
-Git provides a CLI for many tasks in your Git repository.  It is common for Git users to use the CLI to directly manipulate branches (local & remote).  Some examples include:
+]Git provides a CLI for many tasks in your Git repository.  It is common for Git users to use the CLI to directly manipulate branches (local & remote).  Some examples include:
 * `pull` changes from the Remote repository/branch (or you can `fetch` + `merge`)
 * create (`checkout`) local branches
 * `add` or `rm` (remove) files from the local repository.  (Note: `add` really means _include_ the file so its changes can be committed.) 
