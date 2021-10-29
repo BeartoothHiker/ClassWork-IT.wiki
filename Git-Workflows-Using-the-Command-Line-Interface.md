@@ -26,6 +26,7 @@ no changes added to commit (use "git add" and/or "git commit -a")
 
 c:\myRepo\Classwork-IT> git add foo.txt
 c:\myRepo\Classwork-IT> git commit -m "UdpateReadme"
+```
 
 * `pull` changes from the Remote repository/branch (or you can `fetch` + `merge`)
 * create (`checkout`) local branches
