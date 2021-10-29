@@ -9,14 +9,15 @@ See the [GitHub Guide for new repository](https://github.com/git-guides/git-init
 Git provides a CLI for many tasks in your Git repository.  It is common for Git users to use the CLI to directly manipulate branches (local & remote). Some examples include:
 
 Typical flow:
-```
-c:\myRepo\Classwork-IT> git checkout main
+#### Update main branch (get any changes others have made)
+```c:\myRepo\Classwork-IT> git checkout main
 c:\myRepo\Classwork-IT> git pull
 ... Edit existing Readme.md ...
 c:\myRepo\Classwork-IT> git status
 On branch main
-Your branch is up to date with 'origin/main'.
+Your branch is up to date with 'origin/main'.```
 
+```
 Changes not staged for commit:
   (use "git add <file>..." to update what will be committed)
   (use "git restore <file>..." to discard changes in working directory)
