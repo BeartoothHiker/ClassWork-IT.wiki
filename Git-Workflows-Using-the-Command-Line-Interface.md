@@ -1,5 +1,4 @@
-## Git Branch/Merge/Pull Repeat: _using the Git-CLI_
-(Command Line Interface)
+## Git Branch/Merge/Pull Repeat: _using the Git Command Line Interface (CLI)_
 
 ### Common Workflow Commands
 Git provides a CLI for many tasks in your Git repository.  It is common for Git users to use the CLI to directly manipulate branches (local & remote).  Some examples include:
