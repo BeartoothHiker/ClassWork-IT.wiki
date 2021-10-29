@@ -1,8 +1,15 @@
 ## Create local repository
 
 ## Connect to GitHub repository using **git clone**
-`cd c:\myRepos`\
-`c:\myRepos> git clone https://github.com/BeartoothHiker/ClassWork-IT.git`
+'''
+cd c:\myRepos
+c:\myRepos> git clone https://github.com/BeartoothHiker/ClassWork-IT.git
+Cloning into 'ClassWork-IT'...
+remote: Enumerating objects: 3, done.
+remote: Counting objects: 100% (3/3), done.
+remote: Total 3 (delta 0), reused 0 (delta 0), pack-reused 0
+Receiving objects: 100% (3/3), done.
+```
 
 ## Git Branch/Merge/Pull Repeat
 
