@@ -1,4 +1,20 @@
-## Create local repository
+## Initializing a repository, either
+`git clone` or `git init ... git push`
+
+See the [GitHub Guide for new repository](https://github.com/git-guides/git-init)
+
+## Create local repository and connect to github
+
+```
+cd c:\myRepos
+md NewRepo && cd NewRepo
+c:\myRepos\NewRepo> git init
+echo New empty repository>ReadMe.md
+git add *
+git commit -m "First commit"
+
+? not sure how: git push?
+```
 
 ## Connect to GitHub repository using **git clone**
 
