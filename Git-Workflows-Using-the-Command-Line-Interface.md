@@ -3,7 +3,7 @@
 
 See the [GitHub Guide for new repository](https://github.com/git-guides/git-init)
 
-## Create local repository and connect to github
+## Create local repository and connect to GitHub (incomplete)
 
 ```
 cd c:\myRepos
@@ -13,7 +13,7 @@ echo New empty repository>ReadMe.md
 git add *
 git commit -m "First commit"
 
-? not sure how: git push?
+?????? what now?
 ```
 
 ## Connect to GitHub repository using **git clone**
