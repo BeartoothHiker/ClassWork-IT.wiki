@@ -30,6 +30,11 @@ c:\code\MyRepo> git pull
 ``` 
 c:\code\MyRepo> git checkout -b workitem123
 Switched to a new branch 'workitem123'
+
+c:\code\MyRepo> git branch
+  BugFix
+  main
+* workitem123      <== '*' denotes active branch
 ``` 
 #### Make edits and check status
 Files can be modified directly in the file system.  Unlike some other source control systems (CVS, Perforce) the files are not write protected.  See notes below about adding/removing files below.
