@@ -3,21 +3,6 @@
 
 See the [GitHub Guide for new repository](https://github.com/git-guides/git-init)
 
-## Create local repository and connect to GitHub
-
-```
-cd c:\myRepos
-c:\myRepos> md NewRepo && cd NewRepo
-c:\myRepos\NewRepo> git init
-c:\myRepos\NewRepo> echo New empty repository>ReadMe.md
-c:\myRepos\NewRepo> git add *
-c:\myRepos\NewRepo> git commit -m "First commit"
-
-c:\myRepos\NewRepo> REM ... now I have a local Git repository ... connect it to github
-
-c:\myRepos\NewRepo> REM to remote repository 'url' - name that connection 'origin'
-c:\myRepos\NewRepo> git remote add origin 'url'
-```
 
 ## Git Branch/Merge/Pull Repeat
 
