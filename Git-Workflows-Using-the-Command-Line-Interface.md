@@ -3,34 +3,45 @@
 
 See the [GitHub Guide for new repository](https://github.com/git-guides/git-init)
 
-## Create local repository and connect to GitHub (incomplete)
+## Create local repository and connect to GitHub
 
 ```
 cd c:\myRepos
-md NewRepo && cd NewRepo
+c:\myRepos> md NewRepo && cd NewRepo
 c:\myRepos\NewRepo> git init
-echo New empty repository>ReadMe.md
-git add *
-git commit -m "First commit"
+c:\myRepos\NewRepo> echo New empty repository>ReadMe.md
+c:\myRepos\NewRepo> git add *
+c:\myRepos\NewRepo> git commit -m "First commit"
 
-?????? what now?
-```
+c:\myRepos\NewRepo> REM ... now I have a local Git repository ... connect it to github
 
-## Connect to GitHub repository using **git clone**
-
-```
-cd c:\myRepos
-c:\myRepos> git clone https://github.com/BeartoothHiker/ClassWork-IT.git
-Cloning into 'ClassWork-IT'...
-remote: Enumerating objects: 3, done.
-remote: Counting objects: 100% (3/3), done.
-remote: Total 3 (delta 0), reused 0 (delta 0), pack-reused 0
-Receiving objects: 100% (3/3), done.
+c:\myRepos\NewRepo> REM to remote repository 'url' - name that connection 'origin'
+c:\myRepos\NewRepo> git remote add origin 'url'
 ```
 
 ## Git Branch/Merge/Pull Repeat
 
-Git provides a CLI for many tasks in your Git repository.  It is common for Git users to use the CLI to directly manipulate branches (local & remote).  Some examples include:
+Git provides a CLI for many tasks in your Git repository.  It is common for Git users to use the CLI to directly manipulate branches (local & remote). Some examples include:
+
+Typical flow:
+```
+c:\myRepo\Classwork-IT> git checkout main
+c:\myRepo\Classwork-IT> git pull
+... Edit existing Readme.md ...
+c:\myRepo\Classwork-IT> git status
+On branch main
+Your branch is up to date with 'origin/main'.
+
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+        modified:   Readme.md
+
+no changes added to commit (use "git add" and/or "git commit -a")
+
+c:\myRepo\Classwork-IT> git add foo.txt
+c:\myRepo\Classwork-IT> git commit -m "UdpateReadme"
+
 * `pull` changes from the Remote repository/branch (or you can `fetch` + `merge`)
 * create (`checkout`) local branches
 * `add` or `rm` (remove) files from the local repository.  (Note: `add` really means _include_ the file so its changes can be committed.) 
