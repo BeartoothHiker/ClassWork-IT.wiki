@@ -69,6 +69,7 @@ To push the current branch and set the remote as upstream, use
 ```
 c:\code\MyRepo> git push --set-upstream origin workitem123
 ``` 
+> **NOTE**: 'origin' is just a name for the upstream repository.  This is a default name, and often used in the documentation.  It is the user's choice what to call this repository. 
 
 ### Now you can create a Pull Request
 Either use the GitHub web interface or you can use the GitHub CLI 
